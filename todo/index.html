@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+<body class="container mt-4 bg-success p-2 bg-opacity-10">
+    <h1  class="card p-3 mb-4 bg-white m-3 text-center">TODO APP</h1>
+    <div class="row">
+        <div class="col-6 border p-3 bg-white">
+            <ul id="lista" class="list-group"></ul>
+        </div>
+        <div class="col-6">
+            <div class="mb-3">
+                <label class="form-label">Tytuł:</label>
+                <input type="text" id="tytul" class="form-control" required>
+            </div>
+        <div class="mb-3">
+            <label class="form-label">Tytuł:</label>
+            <input type="date" id="data" class="form-control" required>
+        </div>
+        <button  id="guzikDodaj" class="btn bg-success" >Dodaj</button> 
+        </div>
+    </div>
+    <script src="public/main.js" defer></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
